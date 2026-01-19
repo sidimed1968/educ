@@ -1,0 +1,5 @@
+{
+  "name": "EduPoll Live - Sondage de Compréhension",
+  "description": "Une application interactive permettant aux enseignants de sonder la compréhension des élèves en temps réel avec des visualisations dynamiques et une assistance IA pour la génération de questions.",
+  "requestFramePermissions": []
+}
